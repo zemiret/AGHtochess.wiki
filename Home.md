@@ -10,3 +10,6 @@ Backend:
 * Python
 * sqlite
 
+Task Management:
+* Post-it-notes
+
