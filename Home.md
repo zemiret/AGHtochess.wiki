@@ -12,6 +12,7 @@ Frontend:
 * React
 * Typescript
 * (+ state management)
+a może Vue.js ?
 
 Backend:
 * Flask
