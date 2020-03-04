@@ -65,3 +65,65 @@ hearthstone battlegrounds)
     - celność
     - obrażenia
     - zasięg
+
+# ROZWIĄZANIA 
+## 3 Fazy w grze:
+1. Sklep
+2. Walka 
+3. Pytania
+
+* Krótki czas na fazy gry
+* liczymy rundy
+
+## Waluta:
+* ECTS
+* fun możliwość: base jako -15, a nie 0
+
+## Quizy:
+* za odp. dostajesz ECTS
+
+* odpowiadasz dobrze: +kilka ECTS
+* odpowiadasz źle: 0
+* nie odpowiadasz: jakiś default (+1) ECTS
+
+## Jednostki:
+* kupujesz jednostki za ECTS
+
+**Typy jednostek:**
+
+Mamy atrybuty + typ magic / normal
+Rodzaj jednostki := Dany atrybut ma najwyższa wartość
+* attack
+* defense
+* magic res
+* crit chance
+* attack speed (?)
+* HP
+* range (za strzelanie poza range, - do ataku)
+
+## Store:
+* totalnie randomowo losowane jednostki
+
+Jak zostanie czasu: 
+* możliwość sprzedawania jednostek
+* im wyższa runda - tym mocniejsze jednostki
+
+## Przebieg walki:
+* strzał na backend - dostajesz odpowiedź z przebiegiem walki
+* wypisujesz to, co wyszło stamtąd
+
+## Rozliczanie
+* -HP na podstawie tego, ile przeciwnik miał jednostek
+
+## PODZIAŁ OSÓB:
+Dzień 1:
+Pair-programming:
+2 pary FE
+2 pary BE
+
+Dzień 2 (maybe):
+1 - "prosty" frontend dookoła
+2 - frontend samej gry
+2/3 - backend
+1 - osoba od assetów
+1 - dogrywanie mechaniki
