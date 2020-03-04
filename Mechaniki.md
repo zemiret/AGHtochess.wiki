@@ -115,7 +115,7 @@ Jak zostanie czasu:
 ## Rozliczanie
 * -HP na podstawie tego, ile przeciwnik miał jednostek
 
-## PODZIAŁ OSÓB:
+## PODZIAŁ OSÓB (zupełnie luźno)
 Dzień 1:
 Pair-programming:
 2 pary FE
