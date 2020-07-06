@@ -115,15 +115,3 @@ Jak zostanie czasu:
 ## Rozliczanie
 * -HP na podstawie tego, ile przeciwnik miał jednostek
 
-## PODZIAŁ OSÓB (zupełnie luźno)
-Dzień 1:
-Pair-programming:
-2 pary FE
-2 pary BE
-
-Dzień 2 (maybe):
-1 - "prosty" frontend dookoła
-2 - frontend samej gry
-2/3 - backend
-1 - osoba od assetów
-1 - dogrywanie mechaniki
