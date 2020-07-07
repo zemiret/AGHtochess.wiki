@@ -8,7 +8,7 @@
 - STORE 
 - BATTLE
 - QUESTION
-- GAMEeND
+- GAME_END
 
 
 # Protokół komunikacji
@@ -145,7 +145,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "messageType": "PLACEuNIT",
+    "messageType": "PLACE_UNIT",
     "payload": {
         "id": 111,
         "x": 10,
