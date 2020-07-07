@@ -122,7 +122,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "action": "buy_unit",
+    "message_type": "buy_unit",
     "payload": {
         "id": 1 
     }
@@ -133,7 +133,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "action": "answer_question",
+    "message_type": "answer_question",
     "payload": {
         "question_id": 10,
         "answer_id": 321
@@ -145,7 +145,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "action": "place_unit",
+    "message_type": "place_unit",
     "payload": {
         "id": 111,
         "x": 10,
