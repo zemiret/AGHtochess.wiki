@@ -22,7 +22,7 @@ GET ws://coordinator/websocket?nickname=nick
 ### Info 
 ```json
 {
-    "message_type": "info",
+    "message_type": "INFO",
     "payload": {
         "message": "Something happened"
     }
@@ -33,7 +33,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "state_change",
+    "message_type": "STATE_CHANGE",
     "payload": {
         "phase": "STORE/BATTLE/QUESTION",
         "phase_ends_at": 14241242141, // unix timestamp
@@ -122,7 +122,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "buy_unit",
+    "message_type": "BUY_UNIT",
     "payload": {
         "id": 1 
     }
@@ -133,7 +133,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "answer_question",
+    "message_type": "ANSWER_QUESTION",
     "payload": {
         "question_id": 10,
         "answer_id": 321
@@ -145,7 +145,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "place_unit",
+    "message_type": "PLACE_UNIT",
     "payload": {
         "id": 111,
         "x": 10,
