@@ -238,9 +238,13 @@ Response
 ```
 {
     "winner": 1,
-    "hp_change": -4,
+    "player_hp_change": -4,
     "log": [
-        "Unit x attacked unit y"
+        {
+            "action": "kill",
+            "who": 12,
+            "whom": 34,
+        },
     ]
 }
 ```
