@@ -8,7 +8,7 @@
 - STORE 
 - BATTLE
 - QUESTION
-- GAME_END
+- GAMEeND
 
 
 # Protokół komunikacji
@@ -22,7 +22,7 @@ GET ws://coordinator/websocket?nickname=nick
 ### Info 
 ```json
 {
-    "message_type": "INFO",
+    "messageType": "INFO",
     "payload": {
         "message": "Something happened"
     }
@@ -33,12 +33,12 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "STATE_CHANGE",
+    "messageType": "STATE_CHANGE",
     "payload": {
         "phase": "STORE/BATTLE/QUESTION",
-        "phase_ends_at": 14241242141, // unix timestamp
+        "phaseEndsAt": 14241242141, // unix timestamp
         "round": 3,
-        "game_result": "WIN/LOSS",
+        "gameResult": "WIN/LOSS",
         "player": {
             "username": "nickname",
             "hp": 100,
@@ -62,11 +62,11 @@ GET ws://coordinator/websocket?nickname=nick
                 "id": 43, // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
-                "magic_resist": 10,
-                "critical_chance": 40,
+                "magicResist": 10,
+                "criticalChance": 40,
                 "hp": 100,
                 "range": 40,
-                "attack_speed": 10,
+                "attackSpeed": 10,
                 "type": "MAGICAL/PHYSICAL",
                 "price": 100
             }
@@ -76,39 +76,39 @@ GET ws://coordinator/websocket?nickname=nick
                 "id": 43, // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
-                "magic_resist": 10,
-                "critical_chance": 40,
+                "magicResist": 10,
+                "criticalChance": 40,
                 "hp": 100,
                 "range": 40,
-                "attack_speed": 10,
+                "attackSpeed": 10,
                 "type": "MAGICAL/PHYSICAL",
                 "price": 100
             }
         ],
-        "units_placement": [
-            {"unit_id": 434, "x": 34, "y": 44},
-            {"unit_id": 434, "x": 34, "y": 44},
+        "unitsPlacement": [
+            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": 434, "x": 34, "y": 44},
         ],
-        "enemy_units": [
+        "enemyUnits": [
             {
                 "id": 43, // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
-                "magic_resist": 10,
-                "critical_chance": 40,
+                "magicResist": 10,
+                "criticalChance": 40,
                 "hp": 100,
                 "range": 40,
-                "attack_speed": 10,
+                "attackSpeed": 10,
                 "type": "MAGICAL/PHYSICAL"
             }
         ],
-        "enemy_units_placement": [
-            {"unit_id": 434, "x": 34, "y": 44},
-            {"unit_id": 434, "x": 34, "y": 44},
+        "enemyUnitsPlacement": [
+            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": 434, "x": 34, "y": 44},
         ],
-        "battle_statistics": {
+        "battleStatistics": {
             "result": "WIN/LOSS",
-            "hp_change": -10,
+            "hpChange": -10,
             "log": [],
         },
     }
@@ -122,7 +122,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "BUY_UNIT",
+    "messageType": "BUY_UNIT",
     "payload": {
         "id": 1 
     }
@@ -133,10 +133,10 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "ANSWER_QUESTION",
+    "messageType": "ANSWER_QUESTION",
     "payload": {
-        "question_id": 10,
-        "answer_id": 321
+        "questionId": 10,
+        "answerId": 321
     }
 }
 ```
@@ -145,7 +145,7 @@ GET ws://coordinator/websocket?nickname=nick
 
 ```json
 {
-    "message_type": "PLACE_UNIT",
+    "messageType": "PLACEuNIT",
     "payload": {
         "id": 111,
         "x": 10,
@@ -173,11 +173,11 @@ Response:
             "id": 43, // id jednostki, nie typu
             "attack": 1,
             "defense": 10,
-            "magic_resist": 10,
-            "critical_chance": 40,
+            "magicResist": 10,
+            "criticalChance": 40,
             "hp": 100,
             "range": 40,
-            "attack_speed": 10,
+            "attackSpeed": 10,
             "type": "MAGICAL/PHYSICAL",
             "price": 300
         }
@@ -191,44 +191,44 @@ Response:
 Request
 ```
 {
-    "player_1": {
+    "player1": {
         "units": [
             {
                 "id": 43, // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
-                "magic_resist": 10,
-                "critical_chance": 40,
+                "magicResist": 10,
+                "criticalChance": 40,
                 "hp": 100,
                 "range": 40,
-                "attack_speed": 10,
+                "attackSpeed": 10,
                 "type": "MAGICAL/PHYSICAL",
                 "price": 100
             }
         ],
-        "units_placement": [
-            {"unit_id": 434, "x": 34, "y": 44},
-            {"unit_id": 434, "x": 34, "y": 44},
+        "unitsPlacement": [
+            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": 434, "x": 34, "y": 44},
         ],
     },
-    "player_2": {
+    "player2": {
         "units": [
             {
                 "id": 43, // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
-                "magic_resist": 10,
-                "critical_chance": 40,
+                "magicResist": 10,
+                "criticalChance": 40,
                 "hp": 100,
                 "range": 40,
-                "attack_speed": 10,
+                "attackSpeed": 10,
                 "type": "MAGICAL/PHYSICAL",
                 "price": 100
             }
         ],
-        "units_placement": [
-            {"unit_id": 434, "x": 34, "y": 44},
-            {"unit_id": 434, "x": 34, "y": 44},
+        "unitsPlacement": [
+            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": 434, "x": 34, "y": 44},
         ],
     }
 }
@@ -238,7 +238,7 @@ Response
 ```
 {
     "winner": 1,
-    "player_hp_change": -4,
+    "playerHpChange": -4,
     "log": [
         {
             "action": "kill",
