@@ -15,7 +15,7 @@
 
 ## Frontend -> Coordinator
 
-GET ws://coordinator/ws?nickname=nick
+GET ws://communicator/ws?nickname=nick
 
 ## coordinator -> frontend
 
