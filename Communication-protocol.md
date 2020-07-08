@@ -59,7 +59,7 @@ GET ws://coordinator/ws?nickname=nick
         },
         "store": [
             {
-                "id": 43, // id jednostki, nie typu
+                "id": "43", // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -73,7 +73,7 @@ GET ws://coordinator/ws?nickname=nick
         ],
         "units": [
             {
-                "id": 43, // id jednostki, nie typu
+                "id": "43", // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -86,12 +86,12 @@ GET ws://coordinator/ws?nickname=nick
             }
         ],
         "unitsPlacement": [
-            {"unitId": 434, "x": 34, "y": 44},
-            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
         ],
         "enemyUnits": [
             {
-                "id": 43, // id jednostki, nie typu
+                "id": "43", // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -103,8 +103,8 @@ GET ws://coordinator/ws?nickname=nick
             }
         ],
         "enemyUnitsPlacement": [
-            {"unitId": 434, "x": 34, "y": 44},
-            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
         ],
         "battleStatistics": {
             "result": "WIN/LOSS",
@@ -147,7 +147,7 @@ GET ws://coordinator/ws?nickname=nick
 {
     "messageType": "PLACE_UNIT",
     "payload": {
-        "id": 111,
+        "id": "111",
         "x": 10,
         "y": 33,
     }
@@ -170,7 +170,7 @@ Response:
 {
     "units": [
         {
-            "id": 43, // id jednostki, nie typu
+            "id": "43", // id jednostki, nie typu
             "attack": 1,
             "defense": 10,
             "magicResist": 10,
@@ -194,7 +194,7 @@ Request
     "player1": {
         "units": [
             {
-                "id": 43, // id jednostki, nie typu
+                "id": "43", // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -207,14 +207,14 @@ Request
             }
         ],
         "unitsPlacement": [
-            {"unitId": 434, "x": 34, "y": 44},
-            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
         ],
     },
     "player2": {
         "units": [
             {
-                "id": 43, // id jednostki, nie typu
+                "id": "43", // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -227,8 +227,8 @@ Request
             }
         ],
         "unitsPlacement": [
-            {"unitId": 434, "x": 34, "y": 44},
-            {"unitId": 434, "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
+            {"unitId": "434", "x": 34, "y": 44},
         ],
     }
 }
@@ -242,8 +242,8 @@ Response
     "log": [
         {
             "action": "kill",
-            "who": 12,
-            "whom": 34,
+            "who": "12",
+            "whom": "34",
         },
     ]
 }
