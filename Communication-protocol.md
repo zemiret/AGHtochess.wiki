@@ -15,7 +15,7 @@
 
 ## Frontend -> Coordinator
 
-GET ws://coordinator/websocket?nickname=nick
+GET ws://coordinator/ws?nickname=nick
 
 ## coordinator -> frontend
 
