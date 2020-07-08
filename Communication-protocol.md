@@ -191,10 +191,10 @@ Response:
 Request
 ```
 {
-    "player1": {
+ "player1": {
         "units": [
             {
-                "id": "43", // id jednostki, nie typu
+                "id": "42",
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -207,14 +207,13 @@ Request
             }
         ],
         "unitsPlacement": [
-            {"unitId": "434", "x": 34, "y": 44},
-            {"unitId": "434", "x": 34, "y": 44},
-        ],
+            {"unitId": "42", "x": 2, "y": 4}
+        ]
     },
     "player2": {
         "units": [
             {
-                "id": "43", // id jednostki, nie typu
+                "id": "43",
                 "attack": 1,
                 "defense": 10,
                 "magicResist": 10,
@@ -227,9 +226,8 @@ Request
             }
         ],
         "unitsPlacement": [
-            {"unitId": "434", "x": 34, "y": 44},
-            {"unitId": "434", "x": 34, "y": 44},
-        ],
+            {"unitId": "43", "x": 2, "y": 1}
+        ]
     }
 }
 ```
