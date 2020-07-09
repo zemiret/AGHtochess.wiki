@@ -115,6 +115,18 @@ GET ws://communicator/ws?nickname=nick
 }
 ```
 
+### Question result
+
+```json
+{
+    "messageType": "QUESTION_RESULT",
+    "payload": {
+        "result": "CORRECT/INCORRECT",
+    }
+}
+```
+
+
 ## Frontend -> coordinator
 
 
