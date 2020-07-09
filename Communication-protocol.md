@@ -153,7 +153,7 @@ GET ws://communicator/ws?nickname=nick
 }
 ```
 
-### Unit setup
+### Adding unit to a gameboard
 
 ```json
 {
@@ -162,6 +162,17 @@ GET ws://communicator/ws?nickname=nick
         "id": "111",
         "x": 10,
         "y": 33,
+    }
+}
+```
+
+### Removing unit from a gameboard
+
+```json
+{
+    "messageType": "UNPLACE_UNIT",
+    "payload": {
+        "id": "111"
     }
 }
 ```
