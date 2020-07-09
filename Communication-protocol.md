@@ -22,7 +22,7 @@ GET ws://communicator/ws?nickname=nick
 ### Info 
 ```json
 {
-    "messageType": "INFO",
+    "messageType": "INFO/ERROR",
     "payload": {
         "message": "Something happened"
     }
