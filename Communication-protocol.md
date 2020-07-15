@@ -49,16 +49,9 @@ GET ws://communicator/ws?nickname=nick
             "hp": 100,
             "money": 1000,
         },
-        "question": {
-            "id": 1124,
-            "text": "Question?",
-            "answers": [
-                {"id": 1, "text": "answer #1"},
-                {"id": 1, "text": "answer #1"},
-            ]
-        },
+        "question": ,
         "store": [
-            {
+            "unit": {
                 "id": "43", // id jednostki, nie typu
                 "attack": 1,
                 "defense": 10,
@@ -69,6 +62,32 @@ GET ws://communicator/ws?nickname=nick
                 "attackSpeed": 10,
                 "type": "MAGICAL/PHYSICAL",
                 "price": 100
+            },
+            "questions": {
+          		"EASY": {
+					"id": 1124,
+					"text": "Question?",
+					"answers": [
+						{"id": 1, "text": "answer #1"},
+						{"id": 1, "text": "answer #1"},
+					]
+				},
+          		"MEDIUM": {
+					"id": 1124,
+					"text": "Question?",
+					"answers": [
+						{"id": 1, "text": "answer #1"},
+						{"id": 1, "text": "answer #1"},
+					]
+				},
+          		"HARD": {
+					"id": 1124,
+					"text": "Question?",
+					"answers": [
+						{"id": 1, "text": "answer #1"},
+						{"id": 1, "text": "answer #1"},
+					]
+				}
             }
         ],
         "units": [
@@ -136,19 +155,9 @@ GET ws://communicator/ws?nickname=nick
 {
     "messageType": "BUY_UNIT",
     "payload": {
-        "id": 1 
-    }
-}
-```
-
-### Answer question
-
-```json
-{
-    "messageType": "ANSWER_QUESTION",
-    "payload": {
-        "questionId": 10,
-        "answerId": 321
+        "id": 1,
+		"questionDifficulty": "EASY",	// optional
+		"answerId": 12, // optional
     }
 }
 ```
@@ -269,3 +278,4 @@ Response
     ]
 }
 ```
+
